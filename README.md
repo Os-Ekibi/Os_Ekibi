@@ -47,6 +47,10 @@ make hizli_test    # her deneyi 10 saniye çalıştırır, denemek için
 make deneyler      # her deneyi 3 kere 60 saniye çalıştırır, çıktılar docs/deneyler/ciktilar klasörüne yazılır
 ```
 
+Bizim aldığımız çıktılar docs/deneyler/ciktilar klasöründe duruyor, deneyleri tekrar çalıştırmadan da bakılabilir. Teknik rapor docs/REPORT.pdf dosyasında. Log dosyaları çok büyük olduğu için repoya koymadık, deney 3'ün logundan kilitlenme, kurtarma, bloke ve çekişme satırlarını gösteren bir kesit deney3_1_log_kesiti.txt dosyasında.
+
+Windows'ta WSL ile deniyorsanız projeyi /mnt/c altındaki bir klasörde değil, WSL'in kendi diskinde, mesela ev klasöründe çalıştırın. Log dosyası Windows diskine yazılınca her satır yavaş yazılıyor ve ölçümler olduğundan düşük çıkıyor. Biz de deneyleri bu yüzden WSL'in kendi diskinde çalıştırdık.
+
 ## Config dosyası
 
 ```
@@ -65,8 +69,9 @@ Satırların sırası fark etmiyor, boşluklara ve yorumlara bakılmıyor. Threa
 ## Klasörler
 
 ```
-src/             kaynak kodlar
-src/common/      ortak yardımcı fonksiyonlar
-docs/            rapor
-docs/deneyler/   örnek config, deney dosyaları ve deney çıktıları
+src/                     kaynak kodlar
+src/common/              ortak yardımcı fonksiyonlar
+docs/REPORT.pdf          teknik rapor
+docs/deneyler/           örnek config ve deney dosyaları
+docs/deneyler/ciktilar/  make deneyler ile aldığımız çıktılar
 ```

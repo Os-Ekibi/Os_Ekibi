@@ -1,0 +1,80 @@
+Çalışma süresi: 60 sn
+Tamponlar: A[20]
+
+Thread  Tür                   Giriş  Çıkış  Periyot
+P1      üretici               -      A      10 ms
+P2      üretici               -      A      10 ms
+P3      üretici               -      A      10 ms
+P4      üretici               -      A      10 ms
+P5      üretici               -      A      10 ms
+P6      üretici               -      A      10 ms
+P7      üretici               -      A      10 ms
+P8      üretici               -      A      10 ms
+P9      üretici               -      A      10 ms
+P10     üretici               -      A      10 ms
+C1      tüketici              A      -      10 ms
+C2      tüketici              A      -      10 ms
+C3      tüketici              A      -      10 ms
+C4      tüketici              A      -      10 ms
+C5      tüketici              A      -      10 ms
+C6      tüketici              A      -      10 ms
+C7      tüketici              A      -      10 ms
+C8      tüketici              A      -      10 ms
+C9      tüketici              A      -      10 ms
+C10     tüketici              A      -      10 ms
+
+[   0.001] ANA  | 20 thread başladı, süre 60 sn
+[   5.010] ANA  | durum: üretilen 4890, tüketilen 4890, A 0/20, kilitlenme 0
+[  10.019] ANA  | durum: üretilen 9790, tüketilen 9790, A 0/20, kilitlenme 0
+[  15.028] ANA  | durum: üretilen 14698, tüketilen 14698, A 0/20, kilitlenme 0
+[  20.037] ANA  | durum: üretilen 19588, tüketilen 19588, A 0/20, kilitlenme 0
+[  25.046] ANA  | durum: üretilen 24501, tüketilen 24501, A 0/20, kilitlenme 0
+[  30.055] ANA  | durum: üretilen 29388, tüketilen 29388, A 0/20, kilitlenme 0
+[  35.065] ANA  | durum: üretilen 34279, tüketilen 34279, A 0/20, kilitlenme 0
+[  40.073] ANA  | durum: üretilen 39178, tüketilen 39178, A 0/20, kilitlenme 0
+[  45.083] ANA  | durum: üretilen 44078, tüketilen 44078, A 0/20, kilitlenme 0
+[  50.093] ANA  | durum: üretilen 48970, tüketilen 48970, A 0/20, kilitlenme 0
+[  55.002] ANA  | durum: üretilen 53760, tüketilen 53760, A 0/20, kilitlenme 0
+[  60.002] ANA  | süre doldu, kapanıyor
+
+Thread Performans Tablosu
+
+Thread  Tür           Üretilen  Tüketilen  Ort.Bekl(ms)  Bloke(ms)   Bloke(%)
+P1      üretici       5865      0          0.036         0.00        0.00%
+P2      üretici       5863      0          0.038         0.00        0.00%
+P3      üretici       5864      0          0.037         0.00        0.00%
+P4      üretici       5864      0          0.034         0.00        0.00%
+P5      üretici       5864      0          0.040         0.00        0.00%
+P6      üretici       5864      0          0.037         0.00        0.00%
+P7      üretici       5864      0          0.037         0.00        0.00%
+P8      üretici       5864      0          0.035         0.00        0.00%
+P9      üretici       5864      0          0.036         0.00        0.00%
+P10     üretici       5864      0          0.033         0.00        0.00%
+C1      tüketici      0         5864       0.037         122.54      0.20%
+C2      tüketici      0         5865       0.030         125.61      0.21%
+C3      tüketici      0         5863       0.034         134.69      0.22%
+C4      tüketici      0         5864       0.034         122.22      0.20%
+C5      tüketici      0         5864       0.034         126.99      0.21%
+C6      tüketici      0         5864       0.034         133.57      0.22%
+C7      tüketici      0         5865       0.030         118.25      0.20%
+C8      tüketici      0         5863       0.035         135.90      0.23%
+C9      tüketici      0         5864       0.036         119.64      0.20%
+C10     tüketici      0         5864       0.035         124.88      0.21%
+
+Genel Performans Özeti
+
+Çalışma süresi         : 60.00 sn
+Toplam üretilen        : 58640 öğe, 977.31 öğe/sn
+Toplam tüketilen       : 58640 öğe, verim 977.31 öğe/sn
+Tamponlarda kalan      : 0 öğe
+Ortalama bekleme       : genel 0.035 ms, üretici 0.036 ms, tüketici 0.034 ms
+Ortalama bloke süresi  : 63.21 ms, %0.11
+Kilitlenme sıklığı     : 0 adet, 0.00 adet/dk
+CPU kullanımı          : %8.22
+Tutarlılık denetimi    : 58640 - 58640 = 0, tamponlarda 0 -> TUTARLI
+
+CSV;deney2.cfg;60.00;58640;58640;977.31;0.035;63.21;0.11;0;0.00;8.22
+[  60.011] DL   | kilitlenme özeti: 0 döngü, 0 tıkanma
+[  60.011] DL   | A kilidi 19401 kez beklendi, aynı anda en çok 16 thread bekledi
+[  60.011] DL   | en çok çekişilen kaynak: A kilidi
+[  60.011] DL   | en uzun bekleme: C5 10 ms boyunca A tamponunda veri bekledi

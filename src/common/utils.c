@@ -33,6 +33,9 @@ double simdi_ms(void)
     return (t.tv_sec - baslangic.tv_sec) * 1000.0 + (t.tv_nsec - baslangic.tv_nsec) / 1000000.0;
 }
 
+// Ödevde thread'lerin zamanlamasının sleep() ile yapılması isteniyor ama sleep
+// saniye cinsinden çalışıyor, bizim periyotlar ise 10 ms gibi milisaniye
+// değerleri. O yüzden aynı işi mikrosaniye cinsinden yapan usleep'i kullandık.
 void uyu_ms(int ms)
 {
     // usleep mikrosaniye alıyor ve 1 saniyeden büyük değer verilmemesi lazım,

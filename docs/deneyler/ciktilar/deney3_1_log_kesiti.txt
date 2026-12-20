@@ -1,0 +1,66 @@
+Deney 3'ün ilk çalıştırmasında logs/deney3_1.log dosyasına yazılan satırlardan kesitler.
+Bütün log yaklaşık 10 bin satır olduğu için repoya koymadık, ekrana çıkan kısım deney3_1.txt dosyasında.
+Log dosyası verildiğinde kilitlenme ve kurtarma satırları ekranda da görünüyor, bloke ve çekişme
+uyarıları ise sadece log dosyasına gidiyor.
+
+Programın başı ve ilk kilitlenme. C1 A'yı, C2 B'yi tutarken birbirinin kilidini istiyor ve izleyici
+C2'yi kurban seçiyor. A ve B kilitlerini aynı anda birden çok thread beklediği için çekişme uyarısı da çıkıyor:
+
+[   0.003] P1   | başladı, A tamponuna her 10 ms'de üretecek
+[   0.003] P2   | başladı, A tamponuna her 10 ms'de üretecek
+[   0.003] P3   | başladı, B tamponuna her 10 ms'de üretecek
+[   0.003] P4   | başladı, B tamponuna her 10 ms'de üretecek
+[   0.003] C1   | başladı, önce A sonra B kilidini alacak, periyot 10 ms
+[   0.003] C1   | A kilidini aldı
+[   0.003] C2   | başladı, önce B sonra A kilidini alacak, periyot 10 ms
+[   0.003] C2   | B kilidini aldı
+[   0.003] C3   | başladı, önce A sonra B kilidini alacak, periyot 10 ms
+[   0.003] C4   | başladı, önce B sonra A kilidini alacak, periyot 10 ms
+[   0.003] ANA  | 9 thread başladı, süre 60 sn
+[   0.004] C5   | başladı, A tamponundan tüketecek, periyot 10 ms
+[   0.004] DL   | izleyici başladı, 100 ms'de bir kontrol edecek
+[   0.104] DL   | !!! KİLİTLENME #1: C1 -> C2 -> C1, beklenen kilitler: B A
+[   0.104] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   0.104] DL   | ÇEKİŞME: C1 thread'inin tuttuğu A kilidini 5 thread bekliyor
+[   0.104] DL   | ÇEKİŞME: C2 thread'inin tuttuğu B kilidini 4 thread bekliyor
+[   0.105] C2   | B kilidini bıraktı
+[   0.105] C2   | geri çekildi, 60 ms sonra yeniden deneyecek
+[   0.105] P3   | B kilidini aldı
+[   0.105] P3   | üretti: 300001 -> B (1/5)
+[   0.105] P3   | B kilidini bıraktı
+[   0.105] P4   | B kilidini aldı
+[   0.105] P4   | üretti: 400001 -> B (2/5)
+[   0.105] P4   | B kilidini bıraktı
+[   0.105] C4   | B kilidini aldı
+
+C5 1 saniyedir A kilidini bekliyor ve izleyici bloke uyarısı veriyor. Kilitlenme çözülünce C5 A kilidini alıyor:
+
+[   0.911] P4   | B dolu, bekliyor
+[   0.911] C4   | B kilidini aldı
+[   1.006] DL   | !!! KİLİTLENME #10: C4 -> C3 -> C4, beklenen kilitler: A B
+[   1.006] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   1.006] DL   | BLOKE: C5 1.0 saniyedir A kilidini bekliyor
+[   1.012] C4   | B kilidini bıraktı
+[   1.012] C4   | geri çekildi, 57 ms sonra yeniden deneyecek
+[   1.013] C3   | B kilidini aldı
+[   1.013] C3   | tüketti: 200003 <- A (3/5)
+[   1.013] C3   | tüketti: 300003 <- B (4/5)
+[   1.013] C3   | B kilidini bıraktı
+[   1.013] C3   | A kilidini bıraktı
+[   1.013] P4   | üretti: 400005 -> B (5/5)
+[   1.013] P4   | B kilidini bıraktı
+[   1.013] P2   | üretti: 200005 -> A (4/5)
+[   1.013] P2   | A kilidini bıraktı
+[   1.013] P1   | üretti: 100005 -> A (5/5)
+[   1.013] P1   | A kilidini bıraktı
+[   1.013] C2   | B kilidini aldı
+[   1.013] C5   | A kilidini aldı
+
+Programın sonu ve kilitlenme özeti:
+
+[  60.069] C3   | bitti, 220 sayı tüketti, 148 kez geri çekildi
+[  60.069] DL   | kilitlenme özeti: 589 döngü, 0 tıkanma
+[  60.069] DL   | A kilidi 2094 kez beklendi, aynı anda en çok 5 thread bekledi
+[  60.069] DL   | B kilidi 1322 kez beklendi, aynı anda en çok 4 thread bekledi
+[  60.069] DL   | en çok çekişilen kaynak: A kilidi
+[  60.069] DL   | en uzun bekleme: C5 1009 ms boyunca A kilidini bekledi

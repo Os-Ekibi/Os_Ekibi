@@ -1,0 +1,1237 @@
+Çalışma süresi: 60 sn
+Tamponlar: A[5] B[5]
+
+Thread  Tür                   Giriş  Çıkış  Periyot
+P1      üretici               -      A      10 ms
+P2      üretici               -      A      10 ms
+P3      üretici               -      B      10 ms
+P4      üretici               -      B      10 ms
+C1      iki kilitli tüketici  A+B    -      10 ms
+C2      iki kilitli tüketici  B+A    -      10 ms
+C3      iki kilitli tüketici  A+B    -      10 ms
+C4      iki kilitli tüketici  B+A    -      10 ms
+C5      tüketici              A      -      10 ms
+
+[   0.003] ANA  | 9 thread başladı, süre 60 sn
+[   0.104] DL   | !!! KİLİTLENME #1: C1 -> C2 -> C1, beklenen kilitler: B A
+[   0.104] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   0.204] DL   | !!! KİLİTLENME #2: C1 -> C4 -> C1, beklenen kilitler: B A
+[   0.204] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   0.304] DL   | !!! KİLİTLENME #3: C1 -> C2 -> C1, beklenen kilitler: B A
+[   0.304] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   0.404] DL   | !!! KİLİTLENME #4: C3 -> C4 -> C3, beklenen kilitler: B A
+[   0.404] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   0.505] DL   | !!! KİLİTLENME #5: C1 -> C2 -> C1, beklenen kilitler: B A
+[   0.505] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   0.605] DL   | !!! KİLİTLENME #6: C3 -> C4 -> C3, beklenen kilitler: B A
+[   0.605] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   0.705] DL   | !!! KİLİTLENME #7: C1 -> C2 -> C1, beklenen kilitler: B A
+[   0.706] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   0.806] DL   | !!! KİLİTLENME #8: C3 -> C2 -> C3, beklenen kilitler: B A
+[   0.806] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   0.906] DL   | !!! KİLİTLENME #9: C2 -> C1 -> C2, beklenen kilitler: A B
+[   0.906] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   1.006] DL   | !!! KİLİTLENME #10: C4 -> C3 -> C4, beklenen kilitler: A B
+[   1.006] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   1.106] DL   | !!! KİLİTLENME #11: C1 -> C2 -> C1, beklenen kilitler: B A
+[   1.107] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   1.207] DL   | !!! KİLİTLENME #12: C3 -> C2 -> C3, beklenen kilitler: B A
+[   1.207] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   1.307] DL   | !!! KİLİTLENME #13: C1 -> C2 -> C1, beklenen kilitler: B A
+[   1.308] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   1.408] DL   | !!! KİLİTLENME #14: C3 -> C4 -> C3, beklenen kilitler: B A
+[   1.408] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   1.508] DL   | !!! KİLİTLENME #15: C1 -> C2 -> C1, beklenen kilitler: B A
+[   1.508] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   1.609] DL   | !!! KİLİTLENME #16: C3 -> C2 -> C3, beklenen kilitler: B A
+[   1.609] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   1.709] DL   | !!! KİLİTLENME #17: C1 -> C2 -> C1, beklenen kilitler: B A
+[   1.710] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   1.810] DL   | !!! KİLİTLENME #18: C3 -> C4 -> C3, beklenen kilitler: B A
+[   1.810] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   1.910] DL   | !!! KİLİTLENME #19: C1 -> C2 -> C1, beklenen kilitler: B A
+[   1.910] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   2.010] DL   | !!! KİLİTLENME #20: C3 -> C4 -> C3, beklenen kilitler: B A
+[   2.010] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   2.111] DL   | !!! KİLİTLENME #21: C1 -> C2 -> C1, beklenen kilitler: B A
+[   2.111] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   2.211] DL   | !!! KİLİTLENME #22: C1 -> C4 -> C1, beklenen kilitler: B A
+[   2.212] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   2.312] DL   | !!! KİLİTLENME #23: C1 -> C2 -> C1, beklenen kilitler: B A
+[   2.312] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   2.413] DL   | !!! KİLİTLENME #24: C3 -> C4 -> C3, beklenen kilitler: B A
+[   2.413] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   2.513] DL   | !!! KİLİTLENME #25: C1 -> C4 -> C1, beklenen kilitler: B A
+[   2.513] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   2.613] DL   | !!! KİLİTLENME #26: C3 -> C2 -> C3, beklenen kilitler: B A
+[   2.613] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   2.713] DL   | !!! KİLİTLENME #27: C1 -> C2 -> C1, beklenen kilitler: B A
+[   2.713] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   2.813] DL   | !!! KİLİTLENME #28: C3 -> C4 -> C3, beklenen kilitler: B A
+[   2.813] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   2.914] DL   | !!! KİLİTLENME #29: C3 -> C2 -> C3, beklenen kilitler: B A
+[   2.914] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   3.014] DL   | !!! KİLİTLENME #30: C1 -> C4 -> C1, beklenen kilitler: B A
+[   3.014] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   3.114] DL   | !!! KİLİTLENME #31: C3 -> C2 -> C3, beklenen kilitler: B A
+[   3.114] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   3.214] DL   | !!! KİLİTLENME #32: C1 -> C4 -> C1, beklenen kilitler: B A
+[   3.214] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   3.314] DL   | !!! KİLİTLENME #33: C3 -> C4 -> C3, beklenen kilitler: B A
+[   3.315] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   3.415] DL   | !!! KİLİTLENME #34: C1 -> C2 -> C1, beklenen kilitler: B A
+[   3.415] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   3.515] DL   | !!! KİLİTLENME #35: C3 -> C4 -> C3, beklenen kilitler: B A
+[   3.516] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   3.616] DL   | !!! KİLİTLENME #36: C1 -> C2 -> C1, beklenen kilitler: B A
+[   3.616] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   3.716] DL   | !!! KİLİTLENME #37: C3 -> C4 -> C3, beklenen kilitler: B A
+[   3.716] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   3.817] DL   | !!! KİLİTLENME #38: C1 -> C2 -> C1, beklenen kilitler: B A
+[   3.817] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   3.917] DL   | !!! KİLİTLENME #39: C1 -> C4 -> C1, beklenen kilitler: B A
+[   3.917] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   4.017] DL   | !!! KİLİTLENME #40: C3 -> C2 -> C3, beklenen kilitler: B A
+[   4.017] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   4.118] DL   | !!! KİLİTLENME #41: C1 -> C2 -> C1, beklenen kilitler: B A
+[   4.118] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   4.218] DL   | !!! KİLİTLENME #42: C3 -> C4 -> C3, beklenen kilitler: B A
+[   4.218] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   4.318] DL   | !!! KİLİTLENME #43: C1 -> C2 -> C1, beklenen kilitler: B A
+[   4.319] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   4.419] DL   | !!! KİLİTLENME #44: C3 -> C4 -> C3, beklenen kilitler: B A
+[   4.419] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   4.520] DL   | !!! KİLİTLENME #45: C1 -> C4 -> C1, beklenen kilitler: B A
+[   4.520] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   4.620] DL   | !!! KİLİTLENME #46: C3 -> C2 -> C3, beklenen kilitler: B A
+[   4.621] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   4.721] DL   | !!! KİLİTLENME #47: C1 -> C4 -> C1, beklenen kilitler: B A
+[   4.721] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   4.821] DL   | !!! KİLİTLENME #48: C3 -> C2 -> C3, beklenen kilitler: B A
+[   4.821] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   4.921] DL   | !!! KİLİTLENME #49: C1 -> C4 -> C1, beklenen kilitler: B A
+[   4.921] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   5.019] ANA  | durum: üretilen 88, tüketilen 82, A 1/5, B 5/5, kilitlenme 49
+[   5.021] DL   | !!! KİLİTLENME #50: C1 -> C2 -> C1, beklenen kilitler: B A
+[   5.021] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   5.122] DL   | !!! KİLİTLENME #51: C1 -> C4 -> C1, beklenen kilitler: B A
+[   5.122] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   5.222] DL   | !!! KİLİTLENME #52: C3 -> C2 -> C3, beklenen kilitler: B A
+[   5.222] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   5.322] DL   | !!! KİLİTLENME #53: C1 -> C4 -> C1, beklenen kilitler: B A
+[   5.322] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   5.422] DL   | !!! KİLİTLENME #54: C3 -> C2 -> C3, beklenen kilitler: B A
+[   5.422] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   5.522] DL   | !!! KİLİTLENME #55: C1 -> C2 -> C1, beklenen kilitler: B A
+[   5.523] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   5.623] DL   | !!! KİLİTLENME #56: C3 -> C4 -> C3, beklenen kilitler: B A
+[   5.623] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   5.723] DL   | !!! KİLİTLENME #57: C1 -> C2 -> C1, beklenen kilitler: B A
+[   5.723] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   5.824] DL   | !!! KİLİTLENME #58: C3 -> C4 -> C3, beklenen kilitler: B A
+[   5.824] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   5.924] DL   | !!! KİLİTLENME #59: C1 -> C2 -> C1, beklenen kilitler: B A
+[   5.924] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   6.025] DL   | !!! KİLİTLENME #60: C3 -> C4 -> C3, beklenen kilitler: B A
+[   6.025] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   6.125] DL   | !!! KİLİTLENME #61: C1 -> C2 -> C1, beklenen kilitler: B A
+[   6.125] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   6.226] DL   | !!! KİLİTLENME #62: C3 -> C2 -> C3, beklenen kilitler: B A
+[   6.226] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   6.327] DL   | !!! KİLİTLENME #63: C1 -> C2 -> C1, beklenen kilitler: B A
+[   6.327] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   6.428] DL   | !!! KİLİTLENME #64: C3 -> C4 -> C3, beklenen kilitler: B A
+[   6.428] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   6.528] DL   | !!! KİLİTLENME #65: C1 -> C2 -> C1, beklenen kilitler: B A
+[   6.528] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   6.628] DL   | !!! KİLİTLENME #66: C3 -> C2 -> C3, beklenen kilitler: B A
+[   6.628] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   6.729] DL   | !!! KİLİTLENME #67: C1 -> C2 -> C1, beklenen kilitler: B A
+[   6.729] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   6.829] DL   | !!! KİLİTLENME #68: C3 -> C4 -> C3, beklenen kilitler: B A
+[   6.829] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   6.930] DL   | !!! KİLİTLENME #69: C3 -> C2 -> C3, beklenen kilitler: B A
+[   6.930] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   7.030] DL   | !!! KİLİTLENME #70: C1 -> C4 -> C1, beklenen kilitler: B A
+[   7.030] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   7.131] DL   | !!! KİLİTLENME #71: C3 -> C4 -> C3, beklenen kilitler: B A
+[   7.131] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   7.231] DL   | !!! KİLİTLENME #72: C1 -> C2 -> C1, beklenen kilitler: B A
+[   7.231] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   7.331] DL   | !!! KİLİTLENME #73: C3 -> C4 -> C3, beklenen kilitler: B A
+[   7.331] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   7.431] DL   | !!! KİLİTLENME #74: C1 -> C2 -> C1, beklenen kilitler: B A
+[   7.432] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   7.532] DL   | !!! KİLİTLENME #75: C3 -> C4 -> C3, beklenen kilitler: B A
+[   7.532] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   7.632] DL   | !!! KİLİTLENME #76: C1 -> C2 -> C1, beklenen kilitler: B A
+[   7.632] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   7.732] DL   | !!! KİLİTLENME #77: C1 -> C4 -> C1, beklenen kilitler: B A
+[   7.732] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   7.832] DL   | !!! KİLİTLENME #78: C3 -> C2 -> C3, beklenen kilitler: B A
+[   7.832] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   7.933] DL   | !!! KİLİTLENME #79: C1 -> C2 -> C1, beklenen kilitler: B A
+[   7.933] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   8.033] DL   | !!! KİLİTLENME #80: C3 -> C4 -> C3, beklenen kilitler: B A
+[   8.033] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   8.133] DL   | !!! KİLİTLENME #81: C1 -> C2 -> C1, beklenen kilitler: B A
+[   8.133] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   8.234] DL   | !!! KİLİTLENME #82: C3 -> C2 -> C3, beklenen kilitler: B A
+[   8.234] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   8.335] DL   | !!! KİLİTLENME #83: C1 -> C2 -> C1, beklenen kilitler: B A
+[   8.335] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   8.436] DL   | !!! KİLİTLENME #84: C3 -> C4 -> C3, beklenen kilitler: B A
+[   8.436] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   8.536] DL   | !!! KİLİTLENME #85: C1 -> C2 -> C1, beklenen kilitler: B A
+[   8.537] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   8.637] DL   | !!! KİLİTLENME #86: C3 -> C4 -> C3, beklenen kilitler: B A
+[   8.637] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   8.738] DL   | !!! KİLİTLENME #87: C1 -> C4 -> C1, beklenen kilitler: B A
+[   8.738] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   8.838] DL   | !!! KİLİTLENME #88: C3 -> C4 -> C3, beklenen kilitler: B A
+[   8.838] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   8.939] DL   | !!! KİLİTLENME #89: C1 -> C2 -> C1, beklenen kilitler: B A
+[   8.939] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   9.039] DL   | !!! KİLİTLENME #90: C3 -> C4 -> C3, beklenen kilitler: B A
+[   9.039] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   9.140] DL   | !!! KİLİTLENME #91: C1 -> C4 -> C1, beklenen kilitler: B A
+[   9.140] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   9.240] DL   | !!! KİLİTLENME #92: C3 -> C4 -> C3, beklenen kilitler: B A
+[   9.240] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   9.341] DL   | !!! KİLİTLENME #93: C1 -> C2 -> C1, beklenen kilitler: B A
+[   9.341] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   9.442] DL   | !!! KİLİTLENME #94: C3 -> C4 -> C3, beklenen kilitler: B A
+[   9.442] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   9.543] DL   | !!! KİLİTLENME #95: C1 -> C4 -> C1, beklenen kilitler: B A
+[   9.543] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   9.643] DL   | !!! KİLİTLENME #96: C3 -> C4 -> C3, beklenen kilitler: B A
+[   9.643] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   9.743] DL   | !!! KİLİTLENME #97: C1 -> C2 -> C1, beklenen kilitler: B A
+[   9.743] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[   9.843] DL   | !!! KİLİTLENME #98: C3 -> C4 -> C3, beklenen kilitler: B A
+[   9.843] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[   9.944] DL   | !!! KİLİTLENME #99: C1 -> C4 -> C1, beklenen kilitler: B A
+[   9.944] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  10.034] ANA  | durum: üretilen 183, tüketilen 173, A 5/5, B 5/5, kilitlenme 99
+[  10.044] DL   | !!! KİLİTLENME #100: C3 -> C4 -> C3, beklenen kilitler: B A
+[  10.044] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  10.144] DL   | !!! KİLİTLENME #101: C1 -> C2 -> C1, beklenen kilitler: B A
+[  10.144] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  10.244] DL   | !!! KİLİTLENME #102: C1 -> C4 -> C1, beklenen kilitler: B A
+[  10.244] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  10.345] DL   | !!! KİLİTLENME #103: C3 -> C2 -> C3, beklenen kilitler: B A
+[  10.345] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  10.445] DL   | !!! KİLİTLENME #104: C1 -> C2 -> C1, beklenen kilitler: B A
+[  10.445] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  10.545] DL   | !!! KİLİTLENME #105: C3 -> C4 -> C3, beklenen kilitler: B A
+[  10.545] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  10.645] DL   | !!! KİLİTLENME #106: C3 -> C2 -> C3, beklenen kilitler: B A
+[  10.645] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  10.745] DL   | !!! KİLİTLENME #107: C1 -> C4 -> C1, beklenen kilitler: B A
+[  10.745] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  10.846] DL   | !!! KİLİTLENME #108: C2 -> C3 -> C2, beklenen kilitler: A B
+[  10.846] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  10.947] DL   | !!! KİLİTLENME #109: C1 -> C4 -> C1, beklenen kilitler: B A
+[  10.947] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  11.047] DL   | !!! KİLİTLENME #110: C1 -> C2 -> C1, beklenen kilitler: B A
+[  11.048] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  11.148] DL   | !!! KİLİTLENME #111: C1 -> C4 -> C1, beklenen kilitler: B A
+[  11.148] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  11.249] DL   | !!! KİLİTLENME #112: C3 -> C2 -> C3, beklenen kilitler: B A
+[  11.249] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  11.350] DL   | !!! KİLİTLENME #113: C1 -> C4 -> C1, beklenen kilitler: B A
+[  11.350] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  11.551] DL   | !!! KİLİTLENME #114: C3 -> C2 -> C3, beklenen kilitler: B A
+[  11.551] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  11.651] DL   | !!! KİLİTLENME #115: C1 -> C4 -> C1, beklenen kilitler: B A
+[  11.652] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  11.752] DL   | !!! KİLİTLENME #116: C3 -> C2 -> C3, beklenen kilitler: B A
+[  11.752] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  11.852] DL   | !!! KİLİTLENME #117: C3 -> C4 -> C3, beklenen kilitler: B A
+[  11.852] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  11.953] DL   | !!! KİLİTLENME #118: C3 -> C2 -> C3, beklenen kilitler: B A
+[  11.953] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  12.053] DL   | !!! KİLİTLENME #119: C1 -> C4 -> C1, beklenen kilitler: B A
+[  12.053] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  12.153] DL   | !!! KİLİTLENME #120: C3 -> C2 -> C3, beklenen kilitler: B A
+[  12.153] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  12.253] DL   | !!! KİLİTLENME #121: C1 -> C4 -> C1, beklenen kilitler: B A
+[  12.253] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  12.353] DL   | !!! KİLİTLENME #122: C3 -> C2 -> C3, beklenen kilitler: B A
+[  12.353] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  12.454] DL   | !!! KİLİTLENME #123: C1 -> C4 -> C1, beklenen kilitler: B A
+[  12.454] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  12.554] DL   | !!! KİLİTLENME #124: C3 -> C2 -> C3, beklenen kilitler: B A
+[  12.554] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  12.654] DL   | !!! KİLİTLENME #125: C1 -> C4 -> C1, beklenen kilitler: B A
+[  12.654] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  12.754] DL   | !!! KİLİTLENME #126: C1 -> C2 -> C1, beklenen kilitler: B A
+[  12.754] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  12.854] DL   | !!! KİLİTLENME #127: C1 -> C4 -> C1, beklenen kilitler: B A
+[  12.854] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  12.955] DL   | !!! KİLİTLENME #128: C3 -> C2 -> C3, beklenen kilitler: B A
+[  12.955] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  13.055] DL   | !!! KİLİTLENME #129: C1 -> C2 -> C1, beklenen kilitler: B A
+[  13.055] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  13.156] DL   | !!! KİLİTLENME #130: C3 -> C4 -> C3, beklenen kilitler: B A
+[  13.156] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  13.256] DL   | !!! KİLİTLENME #131: C1 -> C2 -> C1, beklenen kilitler: B A
+[  13.256] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  13.356] DL   | !!! KİLİTLENME #132: C3 -> C4 -> C3, beklenen kilitler: B A
+[  13.357] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  13.457] DL   | !!! KİLİTLENME #133: C1 -> C2 -> C1, beklenen kilitler: B A
+[  13.457] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  13.558] DL   | !!! KİLİTLENME #134: C1 -> C4 -> C1, beklenen kilitler: B A
+[  13.558] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  13.658] DL   | !!! KİLİTLENME #135: C1 -> C2 -> C1, beklenen kilitler: B A
+[  13.658] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  13.759] DL   | !!! KİLİTLENME #136: C3 -> C4 -> C3, beklenen kilitler: B A
+[  13.759] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  13.859] DL   | !!! KİLİTLENME #137: C1 -> C4 -> C1, beklenen kilitler: B A
+[  13.860] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  13.960] DL   | !!! KİLİTLENME #138: C3 -> C2 -> C3, beklenen kilitler: B A
+[  13.960] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  14.061] DL   | !!! KİLİTLENME #139: C1 -> C2 -> C1, beklenen kilitler: B A
+[  14.061] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  14.161] DL   | !!! KİLİTLENME #140: C3 -> C4 -> C3, beklenen kilitler: B A
+[  14.161] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  14.262] DL   | !!! KİLİTLENME #141: C1 -> C2 -> C1, beklenen kilitler: B A
+[  14.262] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  14.362] DL   | !!! KİLİTLENME #142: C3 -> C4 -> C3, beklenen kilitler: B A
+[  14.363] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  14.463] DL   | !!! KİLİTLENME #143: C1 -> C4 -> C1, beklenen kilitler: B A
+[  14.463] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  14.563] DL   | !!! KİLİTLENME #144: C3 -> C4 -> C3, beklenen kilitler: B A
+[  14.563] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  14.663] DL   | !!! KİLİTLENME #145: C1 -> C2 -> C1, beklenen kilitler: B A
+[  14.663] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  14.764] DL   | !!! KİLİTLENME #146: C3 -> C4 -> C3, beklenen kilitler: B A
+[  14.764] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  14.864] DL   | !!! KİLİTLENME #147: C1 -> C2 -> C1, beklenen kilitler: B A
+[  14.864] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  14.964] DL   | !!! KİLİTLENME #148: C3 -> C4 -> C3, beklenen kilitler: B A
+[  14.964] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  15.050] ANA  | durum: üretilen 275, tüketilen 268, A 2/5, B 5/5, kilitlenme 148
+[  15.064] DL   | !!! KİLİTLENME #149: C1 -> C2 -> C1, beklenen kilitler: B A
+[  15.064] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  15.164] DL   | !!! KİLİTLENME #150: C3 -> C4 -> C3, beklenen kilitler: B A
+[  15.164] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  15.265] DL   | !!! KİLİTLENME #151: C1 -> C4 -> C1, beklenen kilitler: B A
+[  15.265] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  15.365] DL   | !!! KİLİTLENME #152: C3 -> C4 -> C3, beklenen kilitler: B A
+[  15.365] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  15.465] DL   | !!! KİLİTLENME #153: C1 -> C2 -> C1, beklenen kilitler: B A
+[  15.466] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  15.566] DL   | !!! KİLİTLENME #154: C3 -> C4 -> C3, beklenen kilitler: B A
+[  15.566] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  15.667] DL   | !!! KİLİTLENME #155: C1 -> C2 -> C1, beklenen kilitler: B A
+[  15.667] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  15.767] DL   | !!! KİLİTLENME #156: C3 -> C4 -> C3, beklenen kilitler: B A
+[  15.767] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  15.867] DL   | !!! KİLİTLENME #157: C1 -> C2 -> C1, beklenen kilitler: B A
+[  15.867] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  15.968] DL   | !!! KİLİTLENME #158: C3 -> C4 -> C3, beklenen kilitler: B A
+[  15.968] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  16.068] DL   | !!! KİLİTLENME #159: C1 -> C4 -> C1, beklenen kilitler: B A
+[  16.068] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  16.169] DL   | !!! KİLİTLENME #160: C3 -> C4 -> C3, beklenen kilitler: B A
+[  16.169] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  16.269] DL   | !!! KİLİTLENME #161: C1 -> C2 -> C1, beklenen kilitler: B A
+[  16.269] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  16.370] DL   | !!! KİLİTLENME #162: C3 -> C4 -> C3, beklenen kilitler: B A
+[  16.370] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  16.471] DL   | !!! KİLİTLENME #163: C1 -> C2 -> C1, beklenen kilitler: B A
+[  16.471] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  16.571] DL   | !!! KİLİTLENME #164: C1 -> C4 -> C1, beklenen kilitler: B A
+[  16.571] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  16.672] DL   | !!! KİLİTLENME #165: C3 -> C2 -> C3, beklenen kilitler: B A
+[  16.672] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  16.773] DL   | !!! KİLİTLENME #166: C1 -> C2 -> C1, beklenen kilitler: B A
+[  16.773] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  16.873] DL   | !!! KİLİTLENME #167: C3 -> C4 -> C3, beklenen kilitler: B A
+[  16.873] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  16.974] DL   | !!! KİLİTLENME #168: C1 -> C2 -> C1, beklenen kilitler: B A
+[  16.974] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  17.074] DL   | !!! KİLİTLENME #169: C3 -> C4 -> C3, beklenen kilitler: B A
+[  17.074] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  17.174] DL   | !!! KİLİTLENME #170: C1 -> C2 -> C1, beklenen kilitler: B A
+[  17.174] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  17.274] DL   | !!! KİLİTLENME #171: C3 -> C4 -> C3, beklenen kilitler: B A
+[  17.274] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  17.374] DL   | !!! KİLİTLENME #172: C1 -> C4 -> C1, beklenen kilitler: B A
+[  17.374] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  17.474] DL   | !!! KİLİTLENME #173: C3 -> C4 -> C3, beklenen kilitler: B A
+[  17.474] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  17.575] DL   | !!! KİLİTLENME #174: C1 -> C2 -> C1, beklenen kilitler: B A
+[  17.575] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  17.675] DL   | !!! KİLİTLENME #175: C1 -> C4 -> C1, beklenen kilitler: B A
+[  17.675] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  17.775] DL   | !!! KİLİTLENME #176: C3 -> C2 -> C3, beklenen kilitler: B A
+[  17.775] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  17.876] DL   | !!! KİLİTLENME #177: C1 -> C4 -> C1, beklenen kilitler: B A
+[  17.876] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  17.976] DL   | !!! KİLİTLENME #178: C3 -> C2 -> C3, beklenen kilitler: B A
+[  17.976] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  18.076] DL   | !!! KİLİTLENME #179: C1 -> C2 -> C1, beklenen kilitler: B A
+[  18.076] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  18.177] DL   | !!! KİLİTLENME #180: C3 -> C4 -> C3, beklenen kilitler: B A
+[  18.177] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  18.278] DL   | !!! KİLİTLENME #181: C1 -> C2 -> C1, beklenen kilitler: B A
+[  18.278] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  18.378] DL   | !!! KİLİTLENME #182: C3 -> C2 -> C3, beklenen kilitler: B A
+[  18.378] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  18.479] DL   | !!! KİLİTLENME #183: C1 -> C2 -> C1, beklenen kilitler: B A
+[  18.479] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  18.580] DL   | !!! KİLİTLENME #184: C3 -> C4 -> C3, beklenen kilitler: B A
+[  18.580] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  18.680] DL   | !!! KİLİTLENME #185: C1 -> C2 -> C1, beklenen kilitler: B A
+[  18.680] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  18.780] DL   | !!! KİLİTLENME #186: C3 -> C2 -> C3, beklenen kilitler: B A
+[  18.780] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  18.881] DL   | !!! KİLİTLENME #187: C1 -> C2 -> C1, beklenen kilitler: B A
+[  18.881] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  18.982] DL   | !!! KİLİTLENME #188: C3 -> C4 -> C3, beklenen kilitler: B A
+[  18.982] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  19.082] DL   | !!! KİLİTLENME #189: C1 -> C2 -> C1, beklenen kilitler: B A
+[  19.082] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  19.183] DL   | !!! KİLİTLENME #190: C3 -> C2 -> C3, beklenen kilitler: B A
+[  19.183] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  19.284] DL   | !!! KİLİTLENME #191: C1 -> C2 -> C1, beklenen kilitler: B A
+[  19.284] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  19.384] DL   | !!! KİLİTLENME #192: C3 -> C4 -> C3, beklenen kilitler: B A
+[  19.384] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  19.484] DL   | !!! KİLİTLENME #193: C1 -> C2 -> C1, beklenen kilitler: B A
+[  19.484] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  19.584] DL   | !!! KİLİTLENME #194: C3 -> C2 -> C3, beklenen kilitler: B A
+[  19.584] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  19.684] DL   | !!! KİLİTLENME #195: C1 -> C2 -> C1, beklenen kilitler: B A
+[  19.684] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  19.785] DL   | !!! KİLİTLENME #196: C3 -> C4 -> C3, beklenen kilitler: B A
+[  19.785] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  19.885] DL   | !!! KİLİTLENME #197: C1 -> C2 -> C1, beklenen kilitler: B A
+[  19.885] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  19.985] DL   | !!! KİLİTLENME #198: C3 -> C4 -> C3, beklenen kilitler: B A
+[  19.985] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  20.067] ANA  | durum: üretilen 374, tüketilen 365, A 4/5, B 5/5, kilitlenme 198
+[  20.085] DL   | !!! KİLİTLENME #199: C1 -> C4 -> C1, beklenen kilitler: B A
+[  20.085] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  20.186] DL   | !!! KİLİTLENME #200: C3 -> C2 -> C3, beklenen kilitler: B A
+[  20.186] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  20.286] DL   | !!! KİLİTLENME #201: C3 -> C4 -> C3, beklenen kilitler: B A
+[  20.286] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  20.387] DL   | !!! KİLİTLENME #202: C3 -> C2 -> C3, beklenen kilitler: B A
+[  20.387] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  20.487] DL   | !!! KİLİTLENME #203: C1 -> C4 -> C1, beklenen kilitler: B A
+[  20.487] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  20.588] DL   | !!! KİLİTLENME #204: C3 -> C4 -> C3, beklenen kilitler: B A
+[  20.588] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  20.688] DL   | !!! KİLİTLENME #205: C1 -> C2 -> C1, beklenen kilitler: B A
+[  20.688] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  20.788] DL   | !!! KİLİTLENME #206: C3 -> C4 -> C3, beklenen kilitler: B A
+[  20.789] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  20.889] DL   | !!! KİLİTLENME #207: C1 -> C2 -> C1, beklenen kilitler: B A
+[  20.889] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  20.989] DL   | !!! KİLİTLENME #208: C3 -> C4 -> C3, beklenen kilitler: B A
+[  20.989] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  21.090] DL   | !!! KİLİTLENME #209: C1 -> C2 -> C1, beklenen kilitler: B A
+[  21.090] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  21.190] DL   | !!! KİLİTLENME #210: C3 -> C2 -> C3, beklenen kilitler: B A
+[  21.190] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  21.292] DL   | !!! KİLİTLENME #211: C1 -> C2 -> C1, beklenen kilitler: B A
+[  21.292] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  21.392] DL   | !!! KİLİTLENME #212: C3 -> C4 -> C3, beklenen kilitler: B A
+[  21.393] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  21.493] DL   | !!! KİLİTLENME #213: C1 -> C2 -> C1, beklenen kilitler: B A
+[  21.493] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  21.594] DL   | !!! KİLİTLENME #214: C3 -> C4 -> C3, beklenen kilitler: B A
+[  21.594] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  21.694] DL   | !!! KİLİTLENME #215: C1 -> C2 -> C1, beklenen kilitler: B A
+[  21.695] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  21.795] DL   | !!! KİLİTLENME #216: C1 -> C4 -> C1, beklenen kilitler: B A
+[  21.795] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  21.895] DL   | !!! KİLİTLENME #217: C2 -> C3 -> C2, beklenen kilitler: A B
+[  21.895] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  21.995] DL   | !!! KİLİTLENME #218: C2 -> C1 -> C2, beklenen kilitler: A B
+[  21.995] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  22.095] DL   | !!! KİLİTLENME #219: C3 -> C4 -> C3, beklenen kilitler: B A
+[  22.095] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  22.195] DL   | !!! KİLİTLENME #220: C1 -> C2 -> C1, beklenen kilitler: B A
+[  22.196] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  22.296] DL   | !!! KİLİTLENME #221: C3 -> C2 -> C3, beklenen kilitler: B A
+[  22.296] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  22.496] DL   | !!! KİLİTLENME #222: C1 -> C2 -> C1, beklenen kilitler: B A
+[  22.496] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  22.597] DL   | !!! KİLİTLENME #223: C3 -> C4 -> C3, beklenen kilitler: B A
+[  22.597] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  22.798] DL   | !!! KİLİTLENME #224: C1 -> C2 -> C1, beklenen kilitler: B A
+[  22.798] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  22.898] DL   | !!! KİLİTLENME #225: C3 -> C4 -> C3, beklenen kilitler: B A
+[  22.898] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  22.999] DL   | !!! KİLİTLENME #226: C3 -> C2 -> C3, beklenen kilitler: B A
+[  22.999] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  23.099] DL   | !!! KİLİTLENME #227: C1 -> C4 -> C1, beklenen kilitler: B A
+[  23.099] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  23.200] DL   | !!! KİLİTLENME #228: C3 -> C2 -> C3, beklenen kilitler: B A
+[  23.200] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  23.300] DL   | !!! KİLİTLENME #229: C3 -> C4 -> C3, beklenen kilitler: B A
+[  23.301] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  23.401] DL   | !!! KİLİTLENME #230: C3 -> C2 -> C3, beklenen kilitler: B A
+[  23.401] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  23.501] DL   | !!! KİLİTLENME #231: C1 -> C4 -> C1, beklenen kilitler: B A
+[  23.502] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  23.602] DL   | !!! KİLİTLENME #232: C3 -> C2 -> C3, beklenen kilitler: B A
+[  23.603] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  23.703] DL   | !!! KİLİTLENME #233: C1 -> C4 -> C1, beklenen kilitler: B A
+[  23.703] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  23.803] DL   | !!! KİLİTLENME #234: C3 -> C2 -> C3, beklenen kilitler: B A
+[  23.803] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  23.904] DL   | !!! KİLİTLENME #235: C1 -> C2 -> C1, beklenen kilitler: B A
+[  23.904] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  24.005] DL   | !!! KİLİTLENME #236: C3 -> C4 -> C3, beklenen kilitler: B A
+[  24.005] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  24.105] DL   | !!! KİLİTLENME #237: C3 -> C2 -> C3, beklenen kilitler: B A
+[  24.105] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  24.205] DL   | !!! KİLİTLENME #238: C1 -> C4 -> C1, beklenen kilitler: B A
+[  24.205] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  24.305] DL   | !!! KİLİTLENME #239: C3 -> C4 -> C3, beklenen kilitler: B A
+[  24.305] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  24.405] DL   | !!! KİLİTLENME #240: C1 -> C2 -> C1, beklenen kilitler: B A
+[  24.406] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  24.506] DL   | !!! KİLİTLENME #241: C3 -> C4 -> C3, beklenen kilitler: B A
+[  24.506] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  24.606] DL   | !!! KİLİTLENME #242: C1 -> C2 -> C1, beklenen kilitler: B A
+[  24.606] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  24.706] DL   | !!! KİLİTLENME #243: C3 -> C2 -> C3, beklenen kilitler: B A
+[  24.707] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  24.807] DL   | !!! KİLİTLENME #244: C1 -> C4 -> C1, beklenen kilitler: B A
+[  24.807] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  24.907] DL   | !!! KİLİTLENME #245: C3 -> C4 -> C3, beklenen kilitler: B A
+[  24.907] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  25.007] DL   | !!! KİLİTLENME #246: C1 -> C2 -> C1, beklenen kilitler: B A
+[  25.008] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  25.083] ANA  | durum: üretilen 467, tüketilen 458, A 4/5, B 5/5, kilitlenme 246
+[  25.108] DL   | !!! KİLİTLENME #247: C3 -> C4 -> C3, beklenen kilitler: B A
+[  25.108] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  25.209] DL   | !!! KİLİTLENME #248: C1 -> C4 -> C1, beklenen kilitler: B A
+[  25.209] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  25.309] DL   | !!! KİLİTLENME #249: C3 -> C4 -> C3, beklenen kilitler: B A
+[  25.310] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  25.410] DL   | !!! KİLİTLENME #250: C1 -> C2 -> C1, beklenen kilitler: B A
+[  25.410] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  25.510] DL   | !!! KİLİTLENME #251: C1 -> C4 -> C1, beklenen kilitler: B A
+[  25.510] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  25.611] DL   | !!! KİLİTLENME #252: C3 -> C2 -> C3, beklenen kilitler: B A
+[  25.611] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  25.711] DL   | !!! KİLİTLENME #253: C1 -> C4 -> C1, beklenen kilitler: B A
+[  25.711] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  25.811] DL   | !!! KİLİTLENME #254: C1 -> C2 -> C1, beklenen kilitler: B A
+[  25.811] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  25.912] DL   | !!! KİLİTLENME #255: C1 -> C4 -> C1, beklenen kilitler: B A
+[  25.912] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  26.012] DL   | !!! KİLİTLENME #256: C3 -> C2 -> C3, beklenen kilitler: B A
+[  26.012] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  26.113] DL   | !!! KİLİTLENME #257: C1 -> C2 -> C1, beklenen kilitler: B A
+[  26.113] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  26.213] DL   | !!! KİLİTLENME #258: C3 -> C4 -> C3, beklenen kilitler: B A
+[  26.214] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  26.314] DL   | !!! KİLİTLENME #259: C1 -> C2 -> C1, beklenen kilitler: B A
+[  26.314] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  26.414] DL   | !!! KİLİTLENME #260: C3 -> C2 -> C3, beklenen kilitler: B A
+[  26.414] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  26.515] DL   | !!! KİLİTLENME #261: C1 -> C4 -> C1, beklenen kilitler: B A
+[  26.515] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  26.615] DL   | !!! KİLİTLENME #262: C1 -> C2 -> C1, beklenen kilitler: B A
+[  26.615] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  26.715] DL   | !!! KİLİTLENME #263: C1 -> C4 -> C1, beklenen kilitler: B A
+[  26.715] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  26.815] DL   | !!! KİLİTLENME #264: C3 -> C2 -> C3, beklenen kilitler: B A
+[  26.815] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  26.916] DL   | !!! KİLİTLENME #265: C1 -> C4 -> C1, beklenen kilitler: B A
+[  26.916] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  27.016] DL   | !!! KİLİTLENME #266: C1 -> C2 -> C1, beklenen kilitler: B A
+[  27.016] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  27.116] DL   | !!! KİLİTLENME #267: C1 -> C4 -> C1, beklenen kilitler: B A
+[  27.116] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  27.216] DL   | !!! KİLİTLENME #268: C3 -> C2 -> C3, beklenen kilitler: B A
+[  27.216] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  27.317] DL   | !!! KİLİTLENME #269: C1 -> C2 -> C1, beklenen kilitler: B A
+[  27.317] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  27.417] DL   | !!! KİLİTLENME #270: C3 -> C4 -> C3, beklenen kilitler: B A
+[  27.417] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  27.517] DL   | !!! KİLİTLENME #271: C1 -> C2 -> C1, beklenen kilitler: B A
+[  27.517] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  27.618] DL   | !!! KİLİTLENME #272: C3 -> C4 -> C3, beklenen kilitler: B A
+[  27.618] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  27.718] DL   | !!! KİLİTLENME #273: C1 -> C2 -> C1, beklenen kilitler: B A
+[  27.719] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  27.819] DL   | !!! KİLİTLENME #274: C3 -> C4 -> C3, beklenen kilitler: B A
+[  27.819] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  27.920] DL   | !!! KİLİTLENME #275: C3 -> C2 -> C3, beklenen kilitler: B A
+[  27.920] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  28.020] DL   | !!! KİLİTLENME #276: C1 -> C4 -> C1, beklenen kilitler: B A
+[  28.020] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  28.121] DL   | !!! KİLİTLENME #277: C3 -> C2 -> C3, beklenen kilitler: B A
+[  28.121] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  28.221] DL   | !!! KİLİTLENME #278: C1 -> C2 -> C1, beklenen kilitler: B A
+[  28.221] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  28.322] DL   | !!! KİLİTLENME #279: C3 -> C4 -> C3, beklenen kilitler: B A
+[  28.322] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  28.422] DL   | !!! KİLİTLENME #280: C3 -> C2 -> C3, beklenen kilitler: B A
+[  28.423] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  28.523] DL   | !!! KİLİTLENME #281: C1 -> C4 -> C1, beklenen kilitler: B A
+[  28.523] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  28.623] DL   | !!! KİLİTLENME #282: C3 -> C4 -> C3, beklenen kilitler: B A
+[  28.623] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  28.724] DL   | !!! KİLİTLENME #283: C1 -> C2 -> C1, beklenen kilitler: B A
+[  28.724] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  28.824] DL   | !!! KİLİTLENME #284: C1 -> C4 -> C1, beklenen kilitler: B A
+[  28.824] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  28.925] DL   | !!! KİLİTLENME #285: C3 -> C2 -> C3, beklenen kilitler: B A
+[  28.925] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  29.026] DL   | !!! KİLİTLENME #286: C1 -> C2 -> C1, beklenen kilitler: B A
+[  29.026] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  29.126] DL   | !!! KİLİTLENME #287: C3 -> C4 -> C3, beklenen kilitler: B A
+[  29.126] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  29.226] DL   | !!! KİLİTLENME #288: C1 -> C2 -> C1, beklenen kilitler: B A
+[  29.226] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  29.327] DL   | !!! KİLİTLENME #289: C3 -> C2 -> C3, beklenen kilitler: B A
+[  29.327] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  29.427] DL   | !!! KİLİTLENME #290: C1 -> C2 -> C1, beklenen kilitler: B A
+[  29.427] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  29.527] DL   | !!! KİLİTLENME #291: C3 -> C4 -> C3, beklenen kilitler: B A
+[  29.527] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  29.627] DL   | !!! KİLİTLENME #292: C1 -> C2 -> C1, beklenen kilitler: B A
+[  29.627] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  29.728] DL   | !!! KİLİTLENME #293: C3 -> C2 -> C3, beklenen kilitler: B A
+[  29.728] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  29.828] DL   | !!! KİLİTLENME #294: C1 -> C2 -> C1, beklenen kilitler: B A
+[  29.828] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  29.929] DL   | !!! KİLİTLENME #295: C3 -> C4 -> C3, beklenen kilitler: B A
+[  29.929] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  30.030] DL   | !!! KİLİTLENME #296: C1 -> C2 -> C1, beklenen kilitler: B A
+[  30.030] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  30.099] ANA  | durum: üretilen 554, tüketilen 547, A 2/5, B 5/5, kilitlenme 296
+[  30.130] DL   | !!! KİLİTLENME #297: C3 -> C4 -> C3, beklenen kilitler: B A
+[  30.131] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  30.231] DL   | !!! KİLİTLENME #298: C1 -> C2 -> C1, beklenen kilitler: B A
+[  30.231] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  30.332] DL   | !!! KİLİTLENME #299: C3 -> C4 -> C3, beklenen kilitler: B A
+[  30.332] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  30.432] DL   | !!! KİLİTLENME #300: C1 -> C4 -> C1, beklenen kilitler: B A
+[  30.432] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  30.532] DL   | !!! KİLİTLENME #301: C3 -> C4 -> C3, beklenen kilitler: B A
+[  30.533] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  30.633] DL   | !!! KİLİTLENME #302: C1 -> C2 -> C1, beklenen kilitler: B A
+[  30.633] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  30.734] DL   | !!! KİLİTLENME #303: C3 -> C4 -> C3, beklenen kilitler: B A
+[  30.734] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  30.834] DL   | !!! KİLİTLENME #304: C1 -> C2 -> C1, beklenen kilitler: B A
+[  30.835] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  30.936] DL   | !!! KİLİTLENME #305: C3 -> C2 -> C3, beklenen kilitler: B A
+[  30.936] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  31.036] DL   | !!! KİLİTLENME #306: C1 -> C2 -> C1, beklenen kilitler: B A
+[  31.037] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  31.137] DL   | !!! KİLİTLENME #307: C3 -> C4 -> C3, beklenen kilitler: B A
+[  31.137] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  31.237] DL   | !!! KİLİTLENME #308: C1 -> C2 -> C1, beklenen kilitler: B A
+[  31.238] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  31.338] DL   | !!! KİLİTLENME #309: C3 -> C4 -> C3, beklenen kilitler: B A
+[  31.338] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  31.438] DL   | !!! KİLİTLENME #310: C1 -> C2 -> C1, beklenen kilitler: B A
+[  31.438] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  31.539] DL   | !!! KİLİTLENME #311: C3 -> C4 -> C3, beklenen kilitler: B A
+[  31.539] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  31.639] DL   | !!! KİLİTLENME #312: C1 -> C2 -> C1, beklenen kilitler: B A
+[  31.639] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  31.739] DL   | !!! KİLİTLENME #313: C3 -> C2 -> C3, beklenen kilitler: B A
+[  31.739] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  31.839] DL   | !!! KİLİTLENME #314: C1 -> C2 -> C1, beklenen kilitler: B A
+[  31.839] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  31.939] DL   | !!! KİLİTLENME #315: C3 -> C4 -> C3, beklenen kilitler: B A
+[  31.940] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  32.040] DL   | !!! KİLİTLENME #316: C1 -> C2 -> C1, beklenen kilitler: B A
+[  32.040] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  32.140] DL   | !!! KİLİTLENME #317: C3 -> C2 -> C3, beklenen kilitler: B A
+[  32.140] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  32.240] DL   | !!! KİLİTLENME #318: C1 -> C4 -> C1, beklenen kilitler: B A
+[  32.241] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  32.341] DL   | !!! KİLİTLENME #319: C1 -> C2 -> C1, beklenen kilitler: B A
+[  32.341] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  32.441] DL   | !!! KİLİTLENME #320: C1 -> C4 -> C1, beklenen kilitler: B A
+[  32.441] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  32.541] DL   | !!! KİLİTLENME #321: C3 -> C2 -> C3, beklenen kilitler: B A
+[  32.541] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  32.641] DL   | !!! KİLİTLENME #322: C1 -> C2 -> C1, beklenen kilitler: B A
+[  32.641] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  32.742] DL   | !!! KİLİTLENME #323: C3 -> C4 -> C3, beklenen kilitler: B A
+[  32.742] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  32.842] DL   | !!! KİLİTLENME #324: C3 -> C2 -> C3, beklenen kilitler: B A
+[  32.842] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  32.943] DL   | !!! KİLİTLENME #325: C1 -> C4 -> C1, beklenen kilitler: B A
+[  32.943] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  33.043] DL   | !!! KİLİTLENME #326: C3 -> C4 -> C3, beklenen kilitler: B A
+[  33.044] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  33.144] DL   | !!! KİLİTLENME #327: C1 -> C2 -> C1, beklenen kilitler: B A
+[  33.144] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  33.244] DL   | !!! KİLİTLENME #328: C3 -> C4 -> C3, beklenen kilitler: B A
+[  33.244] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  33.345] DL   | !!! KİLİTLENME #329: C3 -> C2 -> C3, beklenen kilitler: B A
+[  33.345] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  33.445] DL   | !!! KİLİTLENME #330: C1 -> C4 -> C1, beklenen kilitler: B A
+[  33.445] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  33.545] DL   | !!! KİLİTLENME #331: C4 -> C3 -> C4, beklenen kilitler: A B
+[  33.545] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  33.645] DL   | !!! KİLİTLENME #332: C2 -> C1 -> C2, beklenen kilitler: A B
+[  33.645] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  33.746] DL   | !!! KİLİTLENME #333: C3 -> C4 -> C3, beklenen kilitler: B A
+[  33.746] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  33.846] DL   | !!! KİLİTLENME #334: C1 -> C2 -> C1, beklenen kilitler: B A
+[  33.846] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  33.946] DL   | !!! KİLİTLENME #335: C2 -> C3 -> C2, beklenen kilitler: A B
+[  33.946] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  34.147] DL   | !!! KİLİTLENME #336: C1 -> C4 -> C1, beklenen kilitler: B A
+[  34.147] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  34.247] DL   | !!! KİLİTLENME #337: C3 -> C4 -> C3, beklenen kilitler: B A
+[  34.247] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  34.447] DL   | !!! KİLİTLENME #338: C1 -> C2 -> C1, beklenen kilitler: B A
+[  34.447] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  34.548] DL   | !!! KİLİTLENME #339: C3 -> C4 -> C3, beklenen kilitler: B A
+[  34.549] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  34.649] DL   | !!! KİLİTLENME #340: C1 -> C4 -> C1, beklenen kilitler: B A
+[  34.649] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  34.749] DL   | !!! KİLİTLENME #341: C3 -> C4 -> C3, beklenen kilitler: B A
+[  34.749] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  34.849] DL   | !!! KİLİTLENME #342: C1 -> C2 -> C1, beklenen kilitler: B A
+[  34.849] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  34.949] DL   | !!! KİLİTLENME #343: C1 -> C4 -> C1, beklenen kilitler: B A
+[  34.949] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  35.015] ANA  | durum: üretilen 642, tüketilen 635, A 3/5, B 4/5, kilitlenme 343
+[  35.050] DL   | !!! KİLİTLENME #344: C3 -> C2 -> C3, beklenen kilitler: B A
+[  35.050] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  35.150] DL   | !!! KİLİTLENME #345: C1 -> C2 -> C1, beklenen kilitler: B A
+[  35.150] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  35.250] DL   | !!! KİLİTLENME #346: C3 -> C4 -> C3, beklenen kilitler: B A
+[  35.250] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  35.351] DL   | !!! KİLİTLENME #347: C1 -> C2 -> C1, beklenen kilitler: B A
+[  35.351] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  35.451] DL   | !!! KİLİTLENME #348: C3 -> C2 -> C3, beklenen kilitler: B A
+[  35.452] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  35.552] DL   | !!! KİLİTLENME #349: C1 -> C2 -> C1, beklenen kilitler: B A
+[  35.552] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  35.652] DL   | !!! KİLİTLENME #350: C3 -> C4 -> C3, beklenen kilitler: B A
+[  35.652] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  35.753] DL   | !!! KİLİTLENME #351: C1 -> C2 -> C1, beklenen kilitler: B A
+[  35.753] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  35.853] DL   | !!! KİLİTLENME #352: C3 -> C2 -> C3, beklenen kilitler: B A
+[  35.853] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  35.953] DL   | !!! KİLİTLENME #353: C1 -> C2 -> C1, beklenen kilitler: B A
+[  35.954] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  36.054] DL   | !!! KİLİTLENME #354: C3 -> C4 -> C3, beklenen kilitler: B A
+[  36.054] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  36.154] DL   | !!! KİLİTLENME #355: C3 -> C2 -> C3, beklenen kilitler: B A
+[  36.154] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  36.254] DL   | !!! KİLİTLENME #356: C1 -> C4 -> C1, beklenen kilitler: B A
+[  36.254] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  36.355] DL   | !!! KİLİTLENME #357: C3 -> C2 -> C3, beklenen kilitler: B A
+[  36.355] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  36.455] DL   | !!! KİLİTLENME #358: C1 -> C2 -> C1, beklenen kilitler: B A
+[  36.455] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  36.555] DL   | !!! KİLİTLENME #359: C3 -> C4 -> C3, beklenen kilitler: B A
+[  36.555] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  36.655] DL   | !!! KİLİTLENME #360: C3 -> C2 -> C3, beklenen kilitler: B A
+[  36.655] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  36.755] DL   | !!! KİLİTLENME #361: C1 -> C4 -> C1, beklenen kilitler: B A
+[  36.755] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  36.856] DL   | !!! KİLİTLENME #362: C3 -> C2 -> C3, beklenen kilitler: B A
+[  36.856] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  36.956] DL   | !!! KİLİTLENME #363: C1 -> C4 -> C1, beklenen kilitler: B A
+[  36.956] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  37.056] DL   | !!! KİLİTLENME #364: C3 -> C2 -> C3, beklenen kilitler: B A
+[  37.056] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  37.157] DL   | !!! KİLİTLENME #365: C1 -> C4 -> C1, beklenen kilitler: B A
+[  37.157] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  37.257] DL   | !!! KİLİTLENME #366: C3 -> C4 -> C3, beklenen kilitler: B A
+[  37.257] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  37.358] DL   | !!! KİLİTLENME #367: C1 -> C2 -> C1, beklenen kilitler: B A
+[  37.358] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  37.458] DL   | !!! KİLİTLENME #368: C3 -> C4 -> C3, beklenen kilitler: B A
+[  37.459] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  37.559] DL   | !!! KİLİTLENME #369: C3 -> C2 -> C3, beklenen kilitler: B A
+[  37.559] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  37.659] DL   | !!! KİLİTLENME #370: C1 -> C4 -> C1, beklenen kilitler: B A
+[  37.660] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  37.760] DL   | !!! KİLİTLENME #371: C3 -> C4 -> C3, beklenen kilitler: B A
+[  37.760] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  37.861] DL   | !!! KİLİTLENME #372: C1 -> C2 -> C1, beklenen kilitler: B A
+[  37.861] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  37.962] DL   | !!! KİLİTLENME #373: C3 -> C4 -> C3, beklenen kilitler: B A
+[  37.962] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  38.062] DL   | !!! KİLİTLENME #374: C1 -> C2 -> C1, beklenen kilitler: B A
+[  38.062] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  38.163] DL   | !!! KİLİTLENME #375: C3 -> C2 -> C3, beklenen kilitler: B A
+[  38.163] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  38.263] DL   | !!! KİLİTLENME #376: C1 -> C4 -> C1, beklenen kilitler: B A
+[  38.263] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  38.364] DL   | !!! KİLİTLENME #377: C3 -> C4 -> C3, beklenen kilitler: B A
+[  38.364] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  38.464] DL   | !!! KİLİTLENME #378: C1 -> C2 -> C1, beklenen kilitler: B A
+[  38.464] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  38.565] DL   | !!! KİLİTLENME #379: C3 -> C4 -> C3, beklenen kilitler: B A
+[  38.565] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  38.665] DL   | !!! KİLİTLENME #380: C1 -> C2 -> C1, beklenen kilitler: B A
+[  38.665] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  38.765] DL   | !!! KİLİTLENME #381: C3 -> C2 -> C3, beklenen kilitler: B A
+[  38.766] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  38.866] DL   | !!! KİLİTLENME #382: C1 -> C2 -> C1, beklenen kilitler: B A
+[  38.866] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  38.966] DL   | !!! KİLİTLENME #383: C3 -> C4 -> C3, beklenen kilitler: B A
+[  38.966] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  39.066] DL   | !!! KİLİTLENME #384: C1 -> C2 -> C1, beklenen kilitler: B A
+[  39.066] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  39.166] DL   | !!! KİLİTLENME #385: C3 -> C4 -> C3, beklenen kilitler: B A
+[  39.167] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  39.267] DL   | !!! KİLİTLENME #386: C3 -> C2 -> C3, beklenen kilitler: B A
+[  39.267] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  39.367] DL   | !!! KİLİTLENME #387: C1 -> C4 -> C1, beklenen kilitler: B A
+[  39.367] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  39.467] DL   | !!! KİLİTLENME #388: C3 -> C2 -> C3, beklenen kilitler: B A
+[  39.467] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  39.567] DL   | !!! KİLİTLENME #389: C1 -> C4 -> C1, beklenen kilitler: B A
+[  39.567] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  39.668] DL   | !!! KİLİTLENME #390: C3 -> C2 -> C3, beklenen kilitler: B A
+[  39.668] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  39.768] DL   | !!! KİLİTLENME #391: C1 -> C4 -> C1, beklenen kilitler: B A
+[  39.768] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  39.869] DL   | !!! KİLİTLENME #392: C3 -> C4 -> C3, beklenen kilitler: B A
+[  39.869] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  39.970] DL   | !!! KİLİTLENME #393: C1 -> C2 -> C1, beklenen kilitler: B A
+[  39.970] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  40.030] ANA  | durum: üretilen 743, tüketilen 736, A 2/5, B 5/5, kilitlenme 393
+[  40.070] DL   | !!! KİLİTLENME #394: C3 -> C4 -> C3, beklenen kilitler: B A
+[  40.070] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  40.171] DL   | !!! KİLİTLENME #395: C1 -> C2 -> C1, beklenen kilitler: B A
+[  40.171] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  40.271] DL   | !!! KİLİTLENME #396: C1 -> C4 -> C1, beklenen kilitler: B A
+[  40.271] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  40.372] DL   | !!! KİLİTLENME #397: C3 -> C2 -> C3, beklenen kilitler: B A
+[  40.372] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  40.472] DL   | !!! KİLİTLENME #398: C1 -> C2 -> C1, beklenen kilitler: B A
+[  40.472] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  40.572] DL   | !!! KİLİTLENME #399: C3 -> C4 -> C3, beklenen kilitler: B A
+[  40.572] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  40.673] DL   | !!! KİLİTLENME #400: C1 -> C2 -> C1, beklenen kilitler: B A
+[  40.673] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  40.774] DL   | !!! KİLİTLENME #401: C3 -> C4 -> C3, beklenen kilitler: B A
+[  40.774] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  40.874] DL   | !!! KİLİTLENME #402: C1 -> C2 -> C1, beklenen kilitler: B A
+[  40.874] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  40.974] DL   | !!! KİLİTLENME #403: C1 -> C4 -> C1, beklenen kilitler: B A
+[  40.974] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  41.075] DL   | !!! KİLİTLENME #404: C3 -> C2 -> C3, beklenen kilitler: B A
+[  41.075] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  41.175] DL   | !!! KİLİTLENME #405: C1 -> C2 -> C1, beklenen kilitler: B A
+[  41.175] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  41.275] DL   | !!! KİLİTLENME #406: C3 -> C4 -> C3, beklenen kilitler: B A
+[  41.275] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  41.376] DL   | !!! KİLİTLENME #407: C1 -> C2 -> C1, beklenen kilitler: B A
+[  41.376] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  41.476] DL   | !!! KİLİTLENME #408: C3 -> C4 -> C3, beklenen kilitler: B A
+[  41.476] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  41.576] DL   | !!! KİLİTLENME #409: C1 -> C2 -> C1, beklenen kilitler: B A
+[  41.576] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  41.676] DL   | !!! KİLİTLENME #410: C3 -> C4 -> C3, beklenen kilitler: B A
+[  41.676] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  41.777] DL   | !!! KİLİTLENME #411: C3 -> C2 -> C3, beklenen kilitler: B A
+[  41.777] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  41.877] DL   | !!! KİLİTLENME #412: C1 -> C4 -> C1, beklenen kilitler: B A
+[  41.877] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  41.977] DL   | !!! KİLİTLENME #413: C3 -> C4 -> C3, beklenen kilitler: B A
+[  41.977] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  42.078] DL   | !!! KİLİTLENME #414: C1 -> C2 -> C1, beklenen kilitler: B A
+[  42.078] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  42.178] DL   | !!! KİLİTLENME #415: C1 -> C4 -> C1, beklenen kilitler: B A
+[  42.178] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  42.279] DL   | !!! KİLİTLENME #416: C3 -> C2 -> C3, beklenen kilitler: B A
+[  42.279] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  42.379] DL   | !!! KİLİTLENME #417: C1 -> C2 -> C1, beklenen kilitler: B A
+[  42.379] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  42.480] DL   | !!! KİLİTLENME #418: C3 -> C4 -> C3, beklenen kilitler: B A
+[  42.480] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  42.580] DL   | !!! KİLİTLENME #419: C1 -> C2 -> C1, beklenen kilitler: B A
+[  42.580] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  42.681] DL   | !!! KİLİTLENME #420: C3 -> C4 -> C3, beklenen kilitler: B A
+[  42.681] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  42.782] DL   | !!! KİLİTLENME #421: C1 -> C4 -> C1, beklenen kilitler: B A
+[  42.782] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  42.882] DL   | !!! KİLİTLENME #422: C3 -> C2 -> C3, beklenen kilitler: B A
+[  42.882] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  42.983] DL   | !!! KİLİTLENME #423: C1 -> C4 -> C1, beklenen kilitler: B A
+[  42.983] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  43.083] DL   | !!! KİLİTLENME #424: C3 -> C2 -> C3, beklenen kilitler: B A
+[  43.084] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  43.184] DL   | !!! KİLİTLENME #425: C1 -> C4 -> C1, beklenen kilitler: B A
+[  43.184] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  43.285] DL   | !!! KİLİTLENME #426: C3 -> C2 -> C3, beklenen kilitler: B A
+[  43.285] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  43.385] DL   | !!! KİLİTLENME #427: C1 -> C4 -> C1, beklenen kilitler: B A
+[  43.385] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  43.485] DL   | !!! KİLİTLENME #428: C3 -> C4 -> C3, beklenen kilitler: B A
+[  43.485] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  43.585] DL   | !!! KİLİTLENME #429: C1 -> C2 -> C1, beklenen kilitler: B A
+[  43.585] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  43.686] DL   | !!! KİLİTLENME #430: C1 -> C4 -> C1, beklenen kilitler: B A
+[  43.686] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  43.786] DL   | !!! KİLİTLENME #431: C3 -> C2 -> C3, beklenen kilitler: B A
+[  43.786] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  43.886] DL   | !!! KİLİTLENME #432: C1 -> C2 -> C1, beklenen kilitler: B A
+[  43.886] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  43.986] DL   | !!! KİLİTLENME #433: C3 -> C4 -> C3, beklenen kilitler: B A
+[  43.986] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  44.087] DL   | !!! KİLİTLENME #434: C1 -> C2 -> C1, beklenen kilitler: B A
+[  44.087] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  44.187] DL   | !!! KİLİTLENME #435: C1 -> C4 -> C1, beklenen kilitler: B A
+[  44.187] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  44.287] DL   | !!! KİLİTLENME #436: C3 -> C2 -> C3, beklenen kilitler: B A
+[  44.287] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  44.387] DL   | !!! KİLİTLENME #437: C1 -> C2 -> C1, beklenen kilitler: B A
+[  44.387] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  44.487] DL   | !!! KİLİTLENME #438: C3 -> C4 -> C3, beklenen kilitler: B A
+[  44.487] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  44.588] DL   | !!! KİLİTLENME #439: C1 -> C2 -> C1, beklenen kilitler: B A
+[  44.588] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  44.688] DL   | !!! KİLİTLENME #440: C2 -> C3 -> C2, beklenen kilitler: A B
+[  44.688] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  44.789] DL   | !!! KİLİTLENME #441: C2 -> C1 -> C2, beklenen kilitler: A B
+[  44.789] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  44.889] DL   | !!! KİLİTLENME #442: C4 -> C3 -> C4, beklenen kilitler: A B
+[  44.889] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  44.989] DL   | !!! KİLİTLENME #443: C1 -> C2 -> C1, beklenen kilitler: B A
+[  44.989] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  45.044] ANA  | durum: üretilen 838, tüketilen 831, A 2/5, B 5/5, kilitlenme 443
+[  45.090] DL   | !!! KİLİTLENME #444: C3 -> C4 -> C3, beklenen kilitler: B A
+[  45.090] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  45.290] DL   | !!! KİLİTLENME #445: C1 -> C4 -> C1, beklenen kilitler: B A
+[  45.290] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  45.391] DL   | !!! KİLİTLENME #446: C2 -> C3 -> C2, beklenen kilitler: A B
+[  45.391] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  45.591] DL   | !!! KİLİTLENME #447: C1 -> C4 -> C1, beklenen kilitler: B A
+[  45.591] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  45.691] DL   | !!! KİLİTLENME #448: C3 -> C2 -> C3, beklenen kilitler: B A
+[  45.692] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  45.792] DL   | !!! KİLİTLENME #449: C1 -> C4 -> C1, beklenen kilitler: B A
+[  45.792] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  45.892] DL   | !!! KİLİTLENME #450: C1 -> C2 -> C1, beklenen kilitler: B A
+[  45.892] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  45.993] DL   | !!! KİLİTLENME #451: C1 -> C4 -> C1, beklenen kilitler: B A
+[  45.993] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  46.093] DL   | !!! KİLİTLENME #452: C3 -> C2 -> C3, beklenen kilitler: B A
+[  46.093] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  46.193] DL   | !!! KİLİTLENME #453: C1 -> C4 -> C1, beklenen kilitler: B A
+[  46.193] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  46.293] DL   | !!! KİLİTLENME #454: C3 -> C2 -> C3, beklenen kilitler: B A
+[  46.293] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  46.393] DL   | !!! KİLİTLENME #455: C1 -> C2 -> C1, beklenen kilitler: B A
+[  46.393] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  46.493] DL   | !!! KİLİTLENME #456: C3 -> C4 -> C3, beklenen kilitler: B A
+[  46.493] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  46.594] DL   | !!! KİLİTLENME #457: C3 -> C2 -> C3, beklenen kilitler: B A
+[  46.594] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  46.694] DL   | !!! KİLİTLENME #458: C1 -> C4 -> C1, beklenen kilitler: B A
+[  46.694] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  46.794] DL   | !!! KİLİTLENME #459: C3 -> C4 -> C3, beklenen kilitler: B A
+[  46.794] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  46.895] DL   | !!! KİLİTLENME #460: C1 -> C2 -> C1, beklenen kilitler: B A
+[  46.895] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  46.996] DL   | !!! KİLİTLENME #461: C3 -> C4 -> C3, beklenen kilitler: B A
+[  46.996] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  47.097] DL   | !!! KİLİTLENME #462: C1 -> C2 -> C1, beklenen kilitler: B A
+[  47.097] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  47.198] DL   | !!! KİLİTLENME #463: C3 -> C2 -> C3, beklenen kilitler: B A
+[  47.198] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  47.298] DL   | !!! KİLİTLENME #464: C1 -> C4 -> C1, beklenen kilitler: B A
+[  47.298] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  47.399] DL   | !!! KİLİTLENME #465: C3 -> C4 -> C3, beklenen kilitler: B A
+[  47.399] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  47.500] DL   | !!! KİLİTLENME #466: C1 -> C2 -> C1, beklenen kilitler: B A
+[  47.500] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  47.600] DL   | !!! KİLİTLENME #467: C1 -> C4 -> C1, beklenen kilitler: B A
+[  47.600] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  47.701] DL   | !!! KİLİTLENME #468: C3 -> C2 -> C3, beklenen kilitler: B A
+[  47.701] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  47.801] DL   | !!! KİLİTLENME #469: C1 -> C2 -> C1, beklenen kilitler: B A
+[  47.801] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  47.902] DL   | !!! KİLİTLENME #470: C3 -> C4 -> C3, beklenen kilitler: B A
+[  47.902] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  48.002] DL   | !!! KİLİTLENME #471: C1 -> C2 -> C1, beklenen kilitler: B A
+[  48.003] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  48.103] DL   | !!! KİLİTLENME #472: C3 -> C4 -> C3, beklenen kilitler: B A
+[  48.103] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  48.203] DL   | !!! KİLİTLENME #473: C1 -> C4 -> C1, beklenen kilitler: B A
+[  48.203] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  48.304] DL   | !!! KİLİTLENME #474: C3 -> C2 -> C3, beklenen kilitler: B A
+[  48.304] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  48.404] DL   | !!! KİLİTLENME #475: C1 -> C2 -> C1, beklenen kilitler: B A
+[  48.404] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  48.505] DL   | !!! KİLİTLENME #476: C3 -> C4 -> C3, beklenen kilitler: B A
+[  48.505] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  48.605] DL   | !!! KİLİTLENME #477: C1 -> C2 -> C1, beklenen kilitler: B A
+[  48.605] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  48.705] DL   | !!! KİLİTLENME #478: C3 -> C4 -> C3, beklenen kilitler: B A
+[  48.705] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  48.805] DL   | !!! KİLİTLENME #479: C1 -> C4 -> C1, beklenen kilitler: B A
+[  48.805] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  48.905] DL   | !!! KİLİTLENME #480: C3 -> C4 -> C3, beklenen kilitler: B A
+[  48.906] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  49.006] DL   | !!! KİLİTLENME #481: C1 -> C2 -> C1, beklenen kilitler: B A
+[  49.006] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  49.106] DL   | !!! KİLİTLENME #482: C1 -> C4 -> C1, beklenen kilitler: B A
+[  49.107] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  49.207] DL   | !!! KİLİTLENME #483: C3 -> C2 -> C3, beklenen kilitler: B A
+[  49.207] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  49.307] DL   | !!! KİLİTLENME #484: C1 -> C4 -> C1, beklenen kilitler: B A
+[  49.308] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  49.408] DL   | !!! KİLİTLENME #485: C1 -> C2 -> C1, beklenen kilitler: B A
+[  49.408] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  49.508] DL   | !!! KİLİTLENME #486: C1 -> C4 -> C1, beklenen kilitler: B A
+[  49.509] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  49.609] DL   | !!! KİLİTLENME #487: C3 -> C2 -> C3, beklenen kilitler: B A
+[  49.609] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  49.710] DL   | !!! KİLİTLENME #488: C1 -> C4 -> C1, beklenen kilitler: B A
+[  49.710] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  49.810] DL   | !!! KİLİTLENME #489: C3 -> C2 -> C3, beklenen kilitler: B A
+[  49.810] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  49.911] DL   | !!! KİLİTLENME #490: C1 -> C4 -> C1, beklenen kilitler: B A
+[  49.911] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  50.011] DL   | !!! KİLİTLENME #491: C3 -> C4 -> C3, beklenen kilitler: B A
+[  50.011] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  50.055] ANA  | durum: üretilen 927, tüketilen 920, A 2/5, B 5/5, kilitlenme 491
+[  50.111] DL   | !!! KİLİTLENME #492: C1 -> C4 -> C1, beklenen kilitler: B A
+[  50.111] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  50.211] DL   | !!! KİLİTLENME #493: C3 -> C2 -> C3, beklenen kilitler: B A
+[  50.212] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  50.312] DL   | !!! KİLİTLENME #494: C1 -> C4 -> C1, beklenen kilitler: B A
+[  50.312] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  50.412] DL   | !!! KİLİTLENME #495: C3 -> C4 -> C3, beklenen kilitler: B A
+[  50.412] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  50.513] DL   | !!! KİLİTLENME #496: C1 -> C4 -> C1, beklenen kilitler: B A
+[  50.513] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  50.614] DL   | !!! KİLİTLENME #497: C3 -> C2 -> C3, beklenen kilitler: B A
+[  50.614] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  50.714] DL   | !!! KİLİTLENME #498: C1 -> C4 -> C1, beklenen kilitler: B A
+[  50.714] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  50.815] DL   | !!! KİLİTLENME #499: C3 -> C2 -> C3, beklenen kilitler: B A
+[  50.815] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  50.915] DL   | !!! KİLİTLENME #500: C1 -> C2 -> C1, beklenen kilitler: B A
+[  50.915] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  51.015] DL   | !!! KİLİTLENME #501: C3 -> C4 -> C3, beklenen kilitler: B A
+[  51.015] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  51.115] DL   | !!! KİLİTLENME #502: C1 -> C2 -> C1, beklenen kilitler: B A
+[  51.115] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  51.215] DL   | !!! KİLİTLENME #503: C1 -> C4 -> C1, beklenen kilitler: B A
+[  51.215] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  51.316] DL   | !!! KİLİTLENME #504: C3 -> C2 -> C3, beklenen kilitler: B A
+[  51.316] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  51.416] DL   | !!! KİLİTLENME #505: C1 -> C2 -> C1, beklenen kilitler: B A
+[  51.416] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  51.517] DL   | !!! KİLİTLENME #506: C3 -> C4 -> C3, beklenen kilitler: B A
+[  51.517] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  51.617] DL   | !!! KİLİTLENME #507: C3 -> C2 -> C3, beklenen kilitler: B A
+[  51.617] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  51.717] DL   | !!! KİLİTLENME #508: C1 -> C4 -> C1, beklenen kilitler: B A
+[  51.717] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  51.818] DL   | !!! KİLİTLENME #509: C3 -> C4 -> C3, beklenen kilitler: B A
+[  51.818] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  51.918] DL   | !!! KİLİTLENME #510: C1 -> C2 -> C1, beklenen kilitler: B A
+[  51.919] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  52.019] DL   | !!! KİLİTLENME #511: C3 -> C4 -> C3, beklenen kilitler: B A
+[  52.019] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  52.119] DL   | !!! KİLİTLENME #512: C1 -> C2 -> C1, beklenen kilitler: B A
+[  52.120] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  52.220] DL   | !!! KİLİTLENME #513: C3 -> C2 -> C3, beklenen kilitler: B A
+[  52.220] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  52.320] DL   | !!! KİLİTLENME #514: C1 -> C2 -> C1, beklenen kilitler: B A
+[  52.320] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  52.420] DL   | !!! KİLİTLENME #515: C3 -> C4 -> C3, beklenen kilitler: B A
+[  52.420] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  52.521] DL   | !!! KİLİTLENME #516: C1 -> C2 -> C1, beklenen kilitler: B A
+[  52.521] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  52.621] DL   | !!! KİLİTLENME #517: C3 -> C2 -> C3, beklenen kilitler: B A
+[  52.621] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  52.722] DL   | !!! KİLİTLENME #518: C1 -> C2 -> C1, beklenen kilitler: B A
+[  52.722] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  52.822] DL   | !!! KİLİTLENME #519: C3 -> C4 -> C3, beklenen kilitler: B A
+[  52.822] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  52.922] DL   | !!! KİLİTLENME #520: C3 -> C2 -> C3, beklenen kilitler: B A
+[  52.923] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  53.023] DL   | !!! KİLİTLENME #521: C1 -> C4 -> C1, beklenen kilitler: B A
+[  53.023] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  53.123] DL   | !!! KİLİTLENME #522: C3 -> C4 -> C3, beklenen kilitler: B A
+[  53.123] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  53.224] DL   | !!! KİLİTLENME #523: C1 -> C2 -> C1, beklenen kilitler: B A
+[  53.224] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  53.324] DL   | !!! KİLİTLENME #524: C3 -> C4 -> C3, beklenen kilitler: B A
+[  53.324] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  53.424] DL   | !!! KİLİTLENME #525: C3 -> C2 -> C3, beklenen kilitler: B A
+[  53.424] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  53.524] DL   | !!! KİLİTLENME #526: C1 -> C4 -> C1, beklenen kilitler: B A
+[  53.524] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  53.624] DL   | !!! KİLİTLENME #527: C3 -> C2 -> C3, beklenen kilitler: B A
+[  53.624] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  53.725] DL   | !!! KİLİTLENME #528: C3 -> C4 -> C3, beklenen kilitler: B A
+[  53.725] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  53.825] DL   | !!! KİLİTLENME #529: C3 -> C2 -> C3, beklenen kilitler: B A
+[  53.825] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  53.925] DL   | !!! KİLİTLENME #530: C1 -> C4 -> C1, beklenen kilitler: B A
+[  53.926] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  54.026] DL   | !!! KİLİTLENME #531: C3 -> C2 -> C3, beklenen kilitler: B A
+[  54.026] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  54.126] DL   | !!! KİLİTLENME #532: C3 -> C4 -> C3, beklenen kilitler: B A
+[  54.126] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  54.227] DL   | !!! KİLİTLENME #533: C3 -> C2 -> C3, beklenen kilitler: B A
+[  54.227] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  54.327] DL   | !!! KİLİTLENME #534: C1 -> C4 -> C1, beklenen kilitler: B A
+[  54.327] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  54.428] DL   | !!! KİLİTLENME #535: C3 -> C4 -> C3, beklenen kilitler: B A
+[  54.428] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  54.528] DL   | !!! KİLİTLENME #536: C1 -> C2 -> C1, beklenen kilitler: B A
+[  54.528] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  54.629] DL   | !!! KİLİTLENME #537: C3 -> C4 -> C3, beklenen kilitler: B A
+[  54.629] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  54.730] DL   | !!! KİLİTLENME #538: C1 -> C2 -> C1, beklenen kilitler: B A
+[  54.730] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  54.830] DL   | !!! KİLİTLENME #539: C3 -> C4 -> C3, beklenen kilitler: B A
+[  54.830] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  54.930] DL   | !!! KİLİTLENME #540: C1 -> C2 -> C1, beklenen kilitler: B A
+[  54.931] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  55.031] DL   | !!! KİLİTLENME #541: C3 -> C4 -> C3, beklenen kilitler: B A
+[  55.031] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  55.067] ANA  | durum: üretilen 1018, tüketilen 1010, A 3/5, B 5/5, kilitlenme 541
+[  55.132] DL   | !!! KİLİTLENME #542: C1 -> C4 -> C1, beklenen kilitler: B A
+[  55.132] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  55.232] DL   | !!! KİLİTLENME #543: C3 -> C4 -> C3, beklenen kilitler: B A
+[  55.232] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  55.333] DL   | !!! KİLİTLENME #544: C1 -> C2 -> C1, beklenen kilitler: B A
+[  55.333] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  55.433] DL   | !!! KİLİTLENME #545: C3 -> C4 -> C3, beklenen kilitler: B A
+[  55.433] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  55.534] DL   | !!! KİLİTLENME #546: C1 -> C2 -> C1, beklenen kilitler: B A
+[  55.534] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  55.634] DL   | !!! KİLİTLENME #547: C3 -> C2 -> C3, beklenen kilitler: B A
+[  55.634] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  55.734] DL   | !!! KİLİTLENME #548: C1 -> C4 -> C1, beklenen kilitler: B A
+[  55.734] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  55.834] DL   | !!! KİLİTLENME #549: C3 -> C4 -> C3, beklenen kilitler: B A
+[  55.834] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  55.935] DL   | !!! KİLİTLENME #550: C1 -> C2 -> C1, beklenen kilitler: B A
+[  55.935] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  56.035] DL   | !!! KİLİTLENME #551: C3 -> C4 -> C3, beklenen kilitler: B A
+[  56.035] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  56.135] DL   | !!! KİLİTLENME #552: C1 -> C2 -> C1, beklenen kilitler: B A
+[  56.135] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  56.235] DL   | !!! KİLİTLENME #553: C3 -> C4 -> C3, beklenen kilitler: B A
+[  56.235] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  56.335] DL   | !!! KİLİTLENME #554: C1 -> C2 -> C1, beklenen kilitler: B A
+[  56.335] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  56.436] DL   | !!! KİLİTLENME #555: C3 -> C4 -> C3, beklenen kilitler: B A
+[  56.436] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  56.536] DL   | !!! KİLİTLENME #556: C1 -> C2 -> C1, beklenen kilitler: B A
+[  56.536] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  56.637] DL   | !!! KİLİTLENME #557: C3 -> C2 -> C3, beklenen kilitler: B A
+[  56.637] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  56.737] DL   | !!! KİLİTLENME #558: C1 -> C2 -> C1, beklenen kilitler: B A
+[  56.737] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  56.837] DL   | !!! KİLİTLENME #559: C3 -> C4 -> C3, beklenen kilitler: B A
+[  56.837] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  56.938] DL   | !!! KİLİTLENME #560: C1 -> C2 -> C1, beklenen kilitler: B A
+[  56.938] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  57.038] DL   | !!! KİLİTLENME #561: C3 -> C2 -> C3, beklenen kilitler: B A
+[  57.038] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  57.138] DL   | !!! KİLİTLENME #562: C1 -> C2 -> C1, beklenen kilitler: B A
+[  57.138] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  57.239] DL   | !!! KİLİTLENME #563: C3 -> C4 -> C3, beklenen kilitler: B A
+[  57.239] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  57.339] DL   | !!! KİLİTLENME #564: C1 -> C2 -> C1, beklenen kilitler: B A
+[  57.339] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  57.440] DL   | !!! KİLİTLENME #565: C3 -> C2 -> C3, beklenen kilitler: B A
+[  57.440] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  57.540] DL   | !!! KİLİTLENME #566: C2 -> C1 -> C2, beklenen kilitler: A B
+[  57.540] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  57.641] DL   | !!! KİLİTLENME #567: C4 -> C3 -> C4, beklenen kilitler: A B
+[  57.641] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  57.741] DL   | !!! KİLİTLENME #568: C1 -> C2 -> C1, beklenen kilitler: B A
+[  57.741] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  57.842] DL   | !!! KİLİTLENME #569: C2 -> C3 -> C2, beklenen kilitler: A B
+[  57.842] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  57.942] DL   | !!! KİLİTLENME #570: C2 -> C1 -> C2, beklenen kilitler: A B
+[  57.942] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  58.042] DL   | !!! KİLİTLENME #571: C4 -> C3 -> C4, beklenen kilitler: A B
+[  58.042] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  58.143] DL   | !!! KİLİTLENME #572: C3 -> C2 -> C3, beklenen kilitler: B A
+[  58.143] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  58.243] DL   | !!! KİLİTLENME #573: C1 -> C4 -> C1, beklenen kilitler: B A
+[  58.243] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  58.343] DL   | !!! KİLİTLENME #574: C2 -> C3 -> C2, beklenen kilitler: A B
+[  58.343] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  58.443] DL   | !!! KİLİTLENME #575: C1 -> C4 -> C1, beklenen kilitler: B A
+[  58.443] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  58.644] DL   | !!! KİLİTLENME #576: C3 -> C2 -> C3, beklenen kilitler: B A
+[  58.644] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  58.744] DL   | !!! KİLİTLENME #577: C1 -> C2 -> C1, beklenen kilitler: B A
+[  58.744] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  58.844] DL   | !!! KİLİTLENME #578: C3 -> C2 -> C3, beklenen kilitler: B A
+[  58.844] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  58.945] DL   | !!! KİLİTLENME #579: C1 -> C4 -> C1, beklenen kilitler: B A
+[  58.945] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  59.046] DL   | !!! KİLİTLENME #580: C3 -> C2 -> C3, beklenen kilitler: B A
+[  59.046] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  59.146] DL   | !!! KİLİTLENME #581: C1 -> C2 -> C1, beklenen kilitler: B A
+[  59.146] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  59.247] DL   | !!! KİLİTLENME #582: C3 -> C2 -> C3, beklenen kilitler: B A
+[  59.247] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  59.348] DL   | !!! KİLİTLENME #583: C1 -> C4 -> C1, beklenen kilitler: B A
+[  59.348] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  59.448] DL   | !!! KİLİTLENME #584: C3 -> C2 -> C3, beklenen kilitler: B A
+[  59.448] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  59.549] DL   | !!! KİLİTLENME #585: C1 -> C2 -> C1, beklenen kilitler: B A
+[  59.549] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  59.649] DL   | !!! KİLİTLENME #586: C3 -> C2 -> C3, beklenen kilitler: B A
+[  59.650] DL   | KURTARMA: C2 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  59.750] DL   | !!! KİLİTLENME #587: C1 -> C4 -> C1, beklenen kilitler: B A
+[  59.750] DL   | KURTARMA: C4 kurban seçildi, A kilidinden vazgeçip elindekini bırakacak
+[  59.851] DL   | !!! KİLİTLENME #588: C3 -> C2 -> C3, beklenen kilitler: B A
+[  59.851] DL   | KURTARMA: C3 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  59.951] DL   | !!! KİLİTLENME #589: C1 -> C2 -> C1, beklenen kilitler: B A
+[  59.951] DL   | KURTARMA: C1 kurban seçildi, B kilidinden vazgeçip elindekini bırakacak
+[  60.004] ANA  | süre doldu, kapanıyor
+
+Thread Performans Tablosu
+
+Thread  Tür           Üretilen  Tüketilen  Ort.Bekl(ms)  Bloke(ms)   Bloke(%)
+P1      üretici       374       0          146.701       1198.40     2.00%
+P2      üretici       375       0          146.265       1201.57     2.00%
+P3      üretici       175       0          174.255       27579.19    45.96%
+P4      üretici       188       0          161.502       27590.94    45.98%
+C1      iki kilitli   0         224        76.789        0.00        0.00%
+C2      iki kilitli   0         132        81.858        0.00        0.00%
+C3      iki kilitli   0         220        79.106        0.00        0.00%
+C4      iki kilitli   0         142        94.318        0.00        0.00%
+C5      tüketici      0         386        144.689       103.45      0.17%
+
+Genel Performans Özeti
+
+Çalışma süresi         : 60.00 sn
+Toplam üretilen        : 1112 öğe, 18.53 öğe/sn
+Toplam tüketilen       : 1104 öğe, verim 18.40 öğe/sn
+Tamponlarda kalan      : 8 öğe
+Ortalama bekleme       : genel 118.947 ms, üretici 153.406 ms, tüketici 96.471 ms
+Ortalama bloke süresi  : 6408.17 ms, %10.68
+Kilitlenme sıklığı     : 589 adet, 588.99 adet/dk
+CPU kullanımı          : %0.95
+Tutarlılık denetimi    : 1112 - 1104 = 8, tamponlarda 8 -> TUTARLI
+
+CSV;deney3.cfg;60.00;1112;1104;18.40;118.947;6408.17;10.68;589;588.99;0.95
+[  60.069] DL   | kilitlenme özeti: 589 döngü, 0 tıkanma
+[  60.069] DL   | A kilidi 2094 kez beklendi, aynı anda en çok 5 thread bekledi
+[  60.069] DL   | B kilidi 1322 kez beklendi, aynı anda en çok 4 thread bekledi
+[  60.069] DL   | en çok çekişilen kaynak: A kilidi
+[  60.069] DL   | en uzun bekleme: C5 1009 ms boyunca A kilidini bekledi
