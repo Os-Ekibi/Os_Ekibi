@@ -1,0 +1,4 @@
+# Windows'ta düzenlenen dosyaların satır sonu da LF olsun,
+# yoksa make ve bash Linux'ta bu dosyaları okurken hata veriyor
+* text=auto eol=lf
+*.pdf binary

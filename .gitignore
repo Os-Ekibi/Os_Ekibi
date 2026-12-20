@@ -1,0 +1,11 @@
+# derleme sırasında oluşan dosyalar, make clean bunları siliyor
+build/
+bin/
+
+# ayrıntılı loglar çok büyük olabildiği için repoya konmuyor,
+# teslim edilecek çıktılar ciktilar klasöründe
+logs/
+
+# editör dosyaları
+.vscode/
+*.swp
