@@ -25,8 +25,9 @@ PROG = bin/simulasyon
 
 all: $(PROG)
 
+# logs klasörünü de burda açıyoruz, yoksa log dosyası verince program onu açamıyor
 $(PROG): $(OBJ)
-	@mkdir -p bin
+	@mkdir -p bin logs
 	$(CC) $(OBJ) -o $@ $(LDFLAGS)
 
 # -MMD -MP ile her .c nin hangi .h ları kullandığı kaydediliyor, bir .h
